@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OMDB Movie Search</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <section class="hero" aria-labelledby="app-title">
+      <p class="eyebrow">OMDB Movie Search</p>
+      <h1 id="app-title">Find your next movie in seconds.</h1>
+      <p class="intro">
+        Search by title to view key movie details, ratings, cast, and plot information.
+      </p>
+
+      <form class="search-form" id="search-form">
+        <label class="sr-only" for="movie-input">Movie title</label>
+        <input
+          id="movie-input"
+          name="movie"
+          type="search"
+          placeholder="Search for a movie title..."
+          autocomplete="off"
+          required
+        >
+        <button type="submit">Search</button>
+      </form>
+    </section>
+
+    <section class="status-message" id="message" aria-live="polite"></section>
+
+    <section class="movie-card hidden" id="movie-card" aria-labelledby="movie-title">
+      <div class="poster-wrap">
+        <img id="movie-poster" src="" alt="">
+      </div>
+
+      <article class="movie-details">
+        <div class="title-row">
+          <div>
+            <p class="movie-year" id="movie-year"></p>
+            <h2 id="movie-title"></h2>
+          </div>
+          <span class="rating" id="movie-rating"></span>
+        </div>
+
+        <dl class="meta-grid">
+          <div>
+            <dt>Genre</dt>
+            <dd id="movie-genre"></dd>
+          </div>
+          <div>
+            <dt>Director</dt>
+            <dd id="movie-director"></dd>
+          </div>
+          <div>
+            <dt>Actors</dt>
+            <dd id="movie-actors"></dd>
+          </div>
+        </dl>
+
+        <div class="plot-block">
+          <h3>Plot</h3>
+          <p id="movie-plot"></p>
+        </div>
+      </article>
+    </section>
+  </main>
+</body>
+</html>
